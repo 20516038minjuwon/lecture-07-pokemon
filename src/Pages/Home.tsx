@@ -24,14 +24,19 @@ const Box=styled(Link)`
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
     padding: 20px 50px;
     transition: 0.5s;
-    
-    &:hover{
+    text-decoration: none;
+    color: #7c7b7b;
+
+    &:hover {
         transform: translateY(-4px);
         box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+        color: #000;
     }
 `;
 const Name=styled.p`
-    a {text-decoration: none;}
+    font-style: oblique;
+    font-weight: 300;
+    font-size: 18px;
 `;
 function Home() {
     const [loading, setLoading] = useState<boolean>(true);
